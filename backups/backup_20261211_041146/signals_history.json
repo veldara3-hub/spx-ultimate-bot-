@@ -3965,6 +3965,144 @@
         "trend": "bullish"
       },
       "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-04T08:18:09.319960+00:00",
+      "price": 739.18,
+      "decision": "🟡 CALL بحذر",
+      "score": 2,
+      "reasons": [
+        "✅ MACD إيجابي",
+        "🟢 VIX مستقر (18.46)",
+        "🕯️ 📊 لا توجد أنماط واضحة"
+      ],
+      "indicators": {
+        "rsi": 43.01,
+        "macd": -6.5549,
+        "macd_signal": -9.0578,
+        "sma_20": 734.33,
+        "sma_50": 754.68,
+        "bb_upper": 767.83,
+        "bb_lower": 700.83,
+        "volume_ratio": 0.59,
+        "price": 739.18,
+        "vix": 18.46,
+        "hourly_rsi": 49.65,
+        "weekly_rsi": 43.07,
+        "trend": "bullish"
+      },
+      "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-04T19:37:35.903387+00:00",
+      "price": 729.49,
+      "decision": " شراء CALL",
+      "score": 3,
+      "reasons": [
+        "✅ MACD إيجابي",
+        "🟢 VIX مستقر (20.37)",
+        " توافق الإطارات الزمنية",
+        "🕯️ 📊 لا توجد أنماط واضحة"
+      ],
+      "indicators": {
+        "rsi": 40.8,
+        "macd": -6.3369,
+        "macd_signal": -8.5137,
+        "sma_20": 734.15,
+        "sma_50": 753.92,
+        "bb_upper": 767.72,
+        "bb_lower": 700.59,
+        "volume_ratio": 0.51,
+        "price": 729.49,
+        "vix": 20.37,
+        "hourly_rsi": 27.49,
+        "weekly_rsi": 40.23,
+        "trend": "bearish"
+      },
+      "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-08T00:21:52.184245+00:00",
+      "price": 721.14,
+      "decision": " شراء CALL",
+      "score": 3,
+      "reasons": [
+        "✅ MACD إيجابي",
+        "🟢 VIX مستقر (23.26)",
+        " توافق الإطارات الزمنية",
+        "🕯️ 📊 لا توجد أنماط واضحة"
+      ],
+      "indicators": {
+        "rsi": 42.72,
+        "macd": -6.8459,
+        "macd_signal": -8.1969,
+        "sma_20": 733.38,
+        "sma_50": 752.89,
+        "bb_upper": 767.47,
+        "bb_lower": 699.28,
+        "volume_ratio": 0.67,
+        "price": 721.14,
+        "vix": 23.26,
+        "hourly_rsi": 20.15,
+        "weekly_rsi": 38.19,
+        "trend": "bearish"
+      },
+      "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-08T22:14:44.061456+00:00",
+      "price": 724.36,
+      "decision": "🟡 CALL بحذر",
+      "score": 1,
+      "reasons": [
+        "📉 📉 تدفق بيعي قوي",
+        "✅ MACD إيجابي",
+        "🟢 VIX مستقر (21.83)",
+        "🕯️  انعكاس صاعد محتمل"
+      ],
+      "indicators": {
+        "rsi": 46.76,
+        "macd": -6.8224,
+        "macd_signal": -7.9219,
+        "sma_20": 731.96,
+        "sma_50": 752.06,
+        "bb_upper": 765.01,
+        "bb_lower": 698.9,
+        "volume_ratio": 0.58,
+        "price": 724.36,
+        "vix": 21.83,
+        "hourly_rsi": 40.51,
+        "weekly_rsi": 38.81,
+        "trend": "bearish"
+      },
+      "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-10T01:19:16.069396+00:00",
+      "price": NaN,
+      "decision": "🟡 CALL بحذر",
+      "score": 2,
+      "reasons": [
+        "✅ MACD إيجابي",
+        "🟢 VIX مستقر (20.73)",
+        "🕯️ 📊 لا توجد أنماط واضحة"
+      ],
+      "indicators": {
+        "rsi": 47.62,
+        "macd": -6.8217,
+        "macd_signal": -7.701,
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "volume_ratio": 0.8,
+        "price": NaN,
+        "vix": 20.73,
+        "hourly_rsi": 56.84,
+        "weekly_rsi": 38.89,
+        "trend": "bearish"
+      },
+      "status": "pending"
     }
   ]
 }
