@@ -4131,6 +4131,34 @@
         "trend": "bearish"
       },
       "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-12T03:59:06.952067+00:00",
+      "price": 705.29,
+      "decision": "🟡 CALL بحذر",
+      "score": 1,
+      "reasons": [
+        "❌ MACD سلبي",
+        "🟢 VIX مستقر (23.25)",
+        " توافق الإطارات الزمنية",
+        "🕯️ 📊 لا توجد أنماط واضحة"
+      ],
+      "indicators": {
+        "rsi": 57.33,
+        "macd": -9.1685,
+        "macd_signal": -8.0614,
+        "sma_20": 725.29,
+        "sma_50": 748.92,
+        "bb_upper": 754.83,
+        "bb_lower": 695.76,
+        "volume_ratio": 1.01,
+        "price": 705.29,
+        "vix": 23.25,
+        "hourly_rsi": 22.97,
+        "weekly_rsi": 35.37,
+        "trend": "bearish"
+      },
+      "status": "pending"
     }
   ]
 }
