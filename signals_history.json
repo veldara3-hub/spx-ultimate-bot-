@@ -4186,6 +4186,34 @@
         "trend": "bearish"
       },
       "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-16T04:57:40.713346+00:00",
+      "price": NaN,
+      "decision": "🟠 PUT بحذر",
+      "score": -2,
+      "reasons": [
+        "❌ MACD سلبي",
+        "⚠️ VIX مرتفع (25.4)",
+        " توافق الإطارات الزمنية",
+        "🕯️ 📊 لا توجد أنماط واضحة"
+      ],
+      "indicators": {
+        "rsi": 36.22,
+        "macd": -10.4388,
+        "macd_signal": -8.9177,
+        "sma_20": NaN,
+        "sma_50": NaN,
+        "bb_upper": NaN,
+        "bb_lower": NaN,
+        "volume_ratio": 1.22,
+        "price": NaN,
+        "vix": 25.4,
+        "hourly_rsi": 24.09,
+        "weekly_rsi": 33.68,
+        "trend": "bearish"
+      },
+      "status": "pending"
     }
   ]
 }
