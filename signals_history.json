@@ -4433,6 +4433,33 @@
         "trend": "bullish"
       },
       "status": "pending"
+    },
+    {
+      "timestamp": "2026-12-23T17:46:46.690551+00:00",
+      "price": 731.61,
+      "decision": "🟡 CALL بحذر",
+      "score": 2,
+      "reasons": [
+        "✅ MACD إيجابي",
+        "🟢 VIX مستقر (16.26)",
+        "🕯️ 📊 لا توجد أنماط واضحة"
+      ],
+      "indicators": {
+        "rsi": 47.73,
+        "macd": -4.7619,
+        "macd_signal": -8.2639,
+        "sma_20": 718.65,
+        "sma_50": 737.86,
+        "bb_upper": 749.2,
+        "bb_lower": 688.1,
+        "volume_ratio": 0.23,
+        "price": 731.61,
+        "vix": 16.26,
+        "hourly_rsi": 54.79,
+        "weekly_rsi": 44.17,
+        "trend": "bullish"
+      },
+      "status": "pending"
     }
   ]
 }
